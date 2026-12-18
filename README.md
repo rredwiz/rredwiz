@@ -1,6 +1,6 @@
 ### hey, i'm Andrew!
 
-i'm a software developer and incoming third-year cs student.
+i'm a software developer and third-year cs student.
   
 <ul>
 <li>studying @ <a href="https://www.dal.ca/">Dalhousie University</a>.</li>
